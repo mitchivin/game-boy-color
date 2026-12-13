@@ -27,6 +27,7 @@ jobs:
           persist-credentials: false
           path: source
           sparse-checkout: gameBoyColor
+          filter: blob:none
       - uses: actions/setup-node@v5
         with:
           node-version: 24
