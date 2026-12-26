@@ -4,7 +4,7 @@ A Game Boy Color emulator for the browser and a desktop widget for Windows, with
 
 **[Download for Windows](https://github.com/mitchivin/game-boy-color/releases/latest) · [Open live demo](https://mitchivin.github.io/game-boy-color/) · [Explore in DoodleDev](https://doodledev.app/builds/#game-boy-color)**
 
-Current release: **0.0.40**. Free to use. Works on desktop and phone.
+Current release: **0.0.41**. Free to use. Works on desktop and phone.
 
 ![Game Boy Color boot screen](assets/game-boy-color-boot-device-1920x1080.webp)
 
